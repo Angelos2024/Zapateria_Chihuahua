@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-11-27T22:26:13.236Z",
+  "savedAt": "2026-11-29T18:20:01.427Z",
   "source": "zapatos",
   "data": {
     "nextId": 133,
@@ -146,15 +146,15 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Chupacabras negra",
-        "size": "26 x2, 27 x2",
+        "size": "26, 27 x2",
         "sizeDetails": {
-          "26": 2,
+          "26": 1,
           "27": 2
         },
-        "quantity": 4,
+        "quantity": 3,
         "minimum": 3,
         "cost": 370,
-        "salePrice": 410
+        "salePrice": 710
       },
       {
         "id": "inv-122",
@@ -487,12 +487,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Shein Atx Negro",
-        "size": "27, 29",
+        "size": "27",
         "sizeDetails": {
-          "27": 1,
-          "29": 1
+          "27": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 3,
         "cost": 320,
         "salePrice": 660
@@ -931,14 +930,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Mega Negro total",
-        "size": "26 x2, 27 x5, 28 x5, 29 x3",
+        "size": "26 x2, 27 x4, 28 x5, 29 x3",
         "sizeDetails": {
           "26": 2,
-          "27": 5,
+          "27": 4,
           "28": 5,
           "29": 3
         },
-        "quantity": 15,
+        "quantity": 14,
         "minimum": 0,
         "cost": 280,
         "salePrice": 630
