@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-11-29T18:20:01.427Z",
+  "savedAt": "2026-11-29T19:42:57.905Z",
   "source": "zapatos",
   "data": {
     "nextId": 133,
@@ -1588,14 +1588,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Shein Negro",
-        "size": "23 x5, 24 x5, 25, 26 x2",
+        "size": "23 x5, 24 x5, 26 x2",
         "sizeDetails": {
           "23": 5,
           "24": 5,
-          "25": 1,
           "26": 2
         },
-        "quantity": 13,
+        "quantity": 12,
         "minimum": 6,
         "cost": 310,
         "salePrice": 680
