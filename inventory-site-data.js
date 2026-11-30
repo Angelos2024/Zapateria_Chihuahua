@@ -1,8 +1,8 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-11-30T16:13:19.562Z",
+  "savedAt": "2026-11-30T19:58:56.626Z",
   "source": "zapatos",
   "data": {
-    "nextId": 133,
+    "nextId": 134,
     "filters": {
       "audienceView": "ambos",
       "onlyLowStock": false
@@ -211,13 +211,30 @@ window.INVENTORY_SITE_DATA = {
         "id": "inv-130",
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
-        "model": "Botin BullDog",
+        "model": "Botin BullDog café",
+        "size": "26, 27 x2, 28 x2, 29",
+        "sizeDetails": {
+          "26": 1,
+          "27": 2,
+          "28": 2,
+          "29": 1
+        },
+        "quantity": 6,
+        "minimum": 0,
+        "cost": 410,
+        "salePrice": 750
+      },
+      {
+        "id": "inv-133",
+        "audienceGroup": "caballero",
+        "productGroup": "calzado-vaquero",
+        "model": "Botin BullDog negra",
         "size": "",
         "sizeDetails": {},
         "quantity": 0,
         "minimum": 0,
-        "cost": 410,
-        "salePrice": 750
+        "cost": 0,
+        "salePrice": 0
       },
       {
         "id": "inv-14",
