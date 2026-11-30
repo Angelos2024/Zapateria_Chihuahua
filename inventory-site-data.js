@@ -1,8 +1,8 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-11-30T19:58:56.626Z",
+  "savedAt": "2026-11-30T20:03:32.334Z",
   "source": "zapatos",
   "data": {
-    "nextId": 134,
+    "nextId": 135,
     "filters": {
       "audienceView": "ambos",
       "onlyLowStock": false
@@ -156,30 +156,6 @@ window.INVENTORY_SITE_DATA = {
         "salePrice": 710
       },
       {
-        "id": "inv-122",
-        "audienceGroup": "caballero",
-        "productGroup": "calzado-vaquero",
-        "model": "Coyote 2070 Miel",
-        "size": "",
-        "sizeDetails": {},
-        "quantity": 0,
-        "minimum": 0,
-        "cost": 400,
-        "salePrice": 740
-      },
-      {
-        "id": "inv-123",
-        "audienceGroup": "caballero",
-        "productGroup": "calzado-vaquero",
-        "model": "Coyote 2070 café",
-        "size": "",
-        "sizeDetails": {},
-        "quantity": 0,
-        "minimum": 0,
-        "cost": 400,
-        "salePrice": 740
-      },
-      {
         "id": "inv-124",
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
@@ -229,12 +205,35 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Botin BullDog negra",
-        "size": "",
-        "sizeDetails": {},
-        "quantity": 0,
+        "size": "26, 27 x2, 28 x2, 29",
+        "sizeDetails": {
+          "26": 1,
+          "27": 2,
+          "28": 2,
+          "29": 1
+        },
+        "quantity": 6,
         "minimum": 0,
-        "cost": 0,
-        "salePrice": 0
+        "cost": 410,
+        "salePrice": 750
+      },
+      {
+        "id": "inv-134",
+        "audienceGroup": "caballero",
+        "productGroup": "calzado-vaquero",
+        "model": "Bota Miel ",
+        "size": "26, 27 x2, 28 x3, 29 x2, 30 x2",
+        "sizeDetails": {
+          "26": 1,
+          "27": 2,
+          "28": 3,
+          "29": 2,
+          "30": 2
+        },
+        "quantity": 10,
+        "minimum": 0,
+        "cost": 340,
+        "salePrice": 680
       },
       {
         "id": "inv-14",
