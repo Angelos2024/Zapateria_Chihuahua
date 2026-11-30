@@ -1,5 +1,5 @@
 window.PRODUCT_ADMIN_DATA = {
-  "savedAt": "2026-11-04T22:02:35.735Z",
+  "savedAt": "2026-11-30T20:21:24.705Z",
   "source": "product-admin",
   "products": {
     "inventory:botas:atx cafe": {
@@ -1214,6 +1214,27 @@ window.PRODUCT_ADMIN_DATA = {
       ],
       "coverImage": "img/productos/admin-inventory-tenis-mega-negro-total-20261102-151653-1.jpg",
       "image": "img/productos/admin-inventory-tenis-mega-negro-total-20261102-151653-1.jpg"
+    },
+    "inventory:botas:botin bulldog cafe": {
+      "images": [
+        "img/productos/admin-inventory-botas-botin-bulldog-cafe-20261130-140820-1.jpg"
+      ],
+      "coverImage": "img/productos/admin-inventory-botas-botin-bulldog-cafe-20261130-140820-1.jpg",
+      "image": "img/productos/admin-inventory-botas-botin-bulldog-cafe-20261130-140820-1.jpg"
+    },
+    "inventory:botas:botin bulldog negra": {
+      "images": [
+        "img/productos/admin-inventory-botas-botin-bulldog-negra-20261130-140828-1.jpg"
+      ],
+      "coverImage": "img/productos/admin-inventory-botas-botin-bulldog-negra-20261130-140828-1.jpg",
+      "image": "img/productos/admin-inventory-botas-botin-bulldog-negra-20261130-140828-1.jpg"
+    },
+    "inventory:botas:bota miel": {
+      "images": [
+        "img/productos/admin-inventory-botas-bota-miel-20261130-142124-1.jpg"
+      ],
+      "coverImage": "img/productos/admin-inventory-botas-bota-miel-20261130-142124-1.jpg",
+      "image": "img/productos/admin-inventory-botas-bota-miel-20261130-142124-1.jpg"
     }
   }
 };
