@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-11-30T22:01:16.760Z",
+  "savedAt": "2026-11-30T23:20:24.702Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -188,14 +188,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Botin BullDog café",
-        "size": "26, 27 x2, 28 x2, 29",
+        "size": "26, 27 x2, 28, 29",
         "sizeDetails": {
           "26": 1,
           "27": 2,
-          "28": 2,
+          "28": 1,
           "29": 1
         },
-        "quantity": 6,
+        "quantity": 5,
         "minimum": 0,
         "cost": 410,
         "salePrice": 750
