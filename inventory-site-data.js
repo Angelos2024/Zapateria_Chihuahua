@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-11-29T19:42:57.905Z",
+  "savedAt": "2026-11-30T16:13:19.562Z",
   "source": "zapatos",
   "data": {
     "nextId": 133,
@@ -13,13 +13,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Nicadabra Ocre suela de Goma",
-        "size": "26, 28, 29",
+        "size": "26, 29",
         "sizeDetails": {
           "26": 1,
-          "28": 1,
           "29": 1
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 4,
         "cost": 400,
         "salePrice": 740
@@ -583,12 +582,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Bota Leo",
-        "size": "27, 29 x2",
+        "size": "29 x2",
         "sizeDetails": {
-          "27": 1,
           "29": 2
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 0,
         "cost": 397,
         "salePrice": 740
