@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-11-30T23:54:33.594Z",
+  "savedAt": "2026-12-01T00:56:10.124Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -59,13 +59,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Nicadabra Ocre Truck",
-        "size": "28, 29, 30",
+        "size": "28, 30",
         "sizeDetails": {
           "28": 1,
-          "29": 1,
           "30": 1
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 4,
         "cost": 410,
         "salePrice": 750
