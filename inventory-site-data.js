@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-01T17:37:42.062Z",
+  "savedAt": "2026-12-01T20:32:13.685Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -444,12 +444,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Cuello largo Negra",
-        "size": "27, 29",
+        "size": "27",
         "sizeDetails": {
-          "27": 1,
-          "29": 1
+          "27": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 2,
         "cost": 545,
         "salePrice": 885
