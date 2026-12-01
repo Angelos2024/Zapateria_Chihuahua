@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-01T00:56:10.124Z",
+  "savedAt": "2026-12-01T16:34:32.381Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -534,12 +534,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Caribu Beige 340",
-        "size": "27, 30",
+        "size": "27",
         "sizeDetails": {
-          "27": 1,
-          "30": 1
+          "27": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 2,
         "cost": 630,
         "salePrice": 970
