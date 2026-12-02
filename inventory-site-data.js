@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-02T19:27:50.472Z",
+  "savedAt": "2026-12-02T21:10:55.598Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -484,12 +484,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Shein Atx verde",
-        "size": "27, 29 x6",
+        "size": "27, 29 x5",
         "sizeDetails": {
           "27": 1,
-          "29": 6
+          "29": 5
         },
-        "quantity": 7,
+        "quantity": 6,
         "minimum": 3,
         "cost": 320,
         "salePrice": 660
