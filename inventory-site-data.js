@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-01T20:32:13.685Z",
+  "savedAt": "2026-12-02T19:27:50.472Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -187,13 +187,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Botin BullDog café",
-        "size": "27 x2, 28, 29",
+        "size": "27, 28, 29",
         "sizeDetails": {
-          "27": 2,
+          "27": 1,
           "28": 1,
           "29": 1
         },
-        "quantity": 4,
+        "quantity": 3,
         "minimum": 0,
         "cost": 410,
         "salePrice": 750
@@ -412,14 +412,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "ATX café",
-        "size": "27 x4, 29 x5, 30 x2, 31",
+        "size": "27 x3, 29 x5, 30 x2, 31",
         "sizeDetails": {
-          "27": 4,
+          "27": 3,
           "29": 5,
           "30": 2,
           "31": 1
         },
-        "quantity": 12,
+        "quantity": 11,
         "minimum": 3,
         "cost": 406,
         "salePrice": 770
@@ -912,13 +912,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Puma",
-        "size": "27, 28 x4, 29 x2",
+        "size": "27, 28 x3, 29 x2",
         "sizeDetails": {
           "27": 1,
-          "28": 4,
+          "28": 3,
           "29": 2
         },
-        "quantity": 7,
+        "quantity": 6,
         "minimum": 0,
         "cost": 340,
         "salePrice": 680
@@ -1328,11 +1328,9 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Pegasus Negro",
-        "size": "23",
-        "sizeDetails": {
-          "23": 1
-        },
-        "quantity": 1,
+        "size": "",
+        "sizeDetails": {},
+        "quantity": 0,
         "minimum": 0,
         "cost": 250,
         "salePrice": 580
