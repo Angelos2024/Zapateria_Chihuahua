@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-02T21:23:50.292Z",
+  "savedAt": "2026-12-02T22:05:29.230Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -860,11 +860,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Axis 028 azul",
-        "size": "28 x2",
+        "size": "28",
         "sizeDetails": {
-          "28": 2
+          "28": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 2,
         "cost": 405,
         "salePrice": 750
@@ -1425,14 +1425,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Axis 28 Rosa",
-        "size": "23, 24 x2, 25 x2, 26",
+        "size": "23, 24 x2, 25 x2",
         "sizeDetails": {
           "23": 1,
           "24": 2,
-          "25": 2,
-          "26": 1
+          "25": 2
         },
-        "quantity": 6,
+        "quantity": 5,
         "minimum": 1,
         "cost": 405,
         "salePrice": 750
