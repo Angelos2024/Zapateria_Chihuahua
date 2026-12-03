@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-02T22:46:21.432Z",
+  "savedAt": "2026-12-03T18:57:50.039Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -187,13 +187,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Botin BullDog café",
-        "size": "27, 28, 29",
+        "size": "28, 29",
         "sizeDetails": {
-          "27": 1,
           "28": 1,
           "29": 1
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 0,
         "cost": 410,
         "salePrice": 750
@@ -484,12 +483,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Shein Atx verde",
-        "size": "27, 29 x5",
+        "size": "29 x5",
         "sizeDetails": {
-          "27": 1,
           "29": 5
         },
-        "quantity": 6,
+        "quantity": 5,
         "minimum": 3,
         "cost": 320,
         "salePrice": 660
@@ -1471,12 +1469,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Vsport Choclo Eva",
-        "size": "23 x2, 26",
+        "size": "23, 26",
         "sizeDetails": {
-          "23": 2,
+          "23": 1,
           "26": 1
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 0,
         "cost": 260,
         "salePrice": 570
@@ -1595,13 +1593,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Shein Negro",
-        "size": "23 x5, 24 x5, 26 x2",
+        "size": "23 x4, 24 x5, 26 x2",
         "sizeDetails": {
-          "23": 5,
+          "23": 4,
           "24": 5,
           "26": 2
         },
-        "quantity": 12,
+        "quantity": 11,
         "minimum": 6,
         "cost": 310,
         "salePrice": 680
