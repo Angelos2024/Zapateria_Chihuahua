@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-03T18:57:50.039Z",
+  "savedAt": "2026-12-04T16:40:38.501Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -219,15 +219,15 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Bota Miel ",
-        "size": "26, 27 x2, 28 x3, 29 x2, 30 x2",
+        "size": "26, 27, 28 x3, 29 x2, 30 x2",
         "sizeDetails": {
           "26": 1,
-          "27": 2,
+          "27": 1,
           "28": 3,
           "29": 2,
           "30": 2
         },
-        "quantity": 10,
+        "quantity": 9,
         "minimum": 0,
         "cost": 340,
         "salePrice": 680
@@ -279,13 +279,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "TRS avena",
-        "size": "27 x4, 28 x2, 29",
+        "size": "27 x3, 28 x2, 29",
         "sizeDetails": {
-          "27": 4,
+          "27": 3,
           "28": 2,
           "29": 1
         },
-        "quantity": 7,
+        "quantity": 6,
         "minimum": 3,
         "cost": 400,
         "salePrice": 740
@@ -1565,13 +1565,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Valentina",
-        "size": "23, 24 x2, 26 x2",
+        "size": "23, 24, 26",
         "sizeDetails": {
           "23": 1,
-          "24": 2,
-          "26": 2
+          "24": 1,
+          "26": 1
         },
-        "quantity": 5,
+        "quantity": 3,
         "minimum": 6,
         "cost": 310,
         "salePrice": 655

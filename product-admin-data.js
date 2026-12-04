@@ -1,5 +1,5 @@
 window.PRODUCT_ADMIN_DATA = {
-  "savedAt": "2026-12-01T16:38:21.351Z",
+  "savedAt": "2026-12-03T20:57:38.619Z",
   "source": "product-admin",
   "products": {
     "inventory:botas:atx cafe": {
@@ -1232,7 +1232,8 @@ window.PRODUCT_ADMIN_DATA = {
     },
     "inventory:botas:bota miel": {
       "images": [
-        "img/productos/admin-inventory-botas-bota-miel-20261130-142124-1.jpg"
+        "img/productos/admin-inventory-botas-bota-miel-20261130-142124-1.jpg",
+        "img/productos/admin-inventory-botas-bota-miel-20261203-145738-2.jpg"
       ],
       "coverImage": "img/productos/admin-inventory-botas-bota-miel-20261130-142124-1.jpg",
       "image": "img/productos/admin-inventory-botas-bota-miel-20261130-142124-1.jpg"
