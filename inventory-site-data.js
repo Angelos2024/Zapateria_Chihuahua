@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-04T16:40:38.501Z",
+  "savedAt": "2026-12-04T17:20:53.950Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -1311,12 +1311,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Ultra Rosa",
-        "size": "25, 26",
+        "size": "25",
         "sizeDetails": {
-          "25": 1,
-          "26": 1
+          "25": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 2,
         "cost": 450,
         "salePrice": 790
