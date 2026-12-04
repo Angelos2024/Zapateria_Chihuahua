@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-04T17:20:53.950Z",
+  "savedAt": "2026-12-04T17:23:25.630Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -721,11 +721,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Ultra Negro",
-        "size": "27 x2",
+        "size": "27 x2, 28 x3, 29 x2",
         "sizeDetails": {
-          "27": 2
+          "27": 2,
+          "28": 3,
+          "29": 2
         },
-        "quantity": 2,
+        "quantity": 7,
         "minimum": 3,
         "cost": 450,
         "salePrice": 790
@@ -761,13 +763,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Sport negro",
-        "size": "23, 26, 27",
+        "size": "23, 26, 27, 28 x2",
         "sizeDetails": {
           "23": 1,
           "26": 1,
-          "27": 1
+          "27": 1,
+          "28": 2
         },
-        "quantity": 3,
+        "quantity": 5,
         "minimum": 1,
         "cost": 405,
         "salePrice": 745
@@ -1299,9 +1302,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Ultra negro",
-        "size": "",
-        "sizeDetails": {},
-        "quantity": 0,
+        "size": "24, 25, 26",
+        "sizeDetails": {
+          "24": 1,
+          "25": 1,
+          "26": 1
+        },
+        "quantity": 3,
         "minimum": 2,
         "cost": 450,
         "salePrice": 790
@@ -1351,12 +1358,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Sport rosa",
-        "size": "22, 26",
+        "size": "22, 24, 25, 26",
         "sizeDetails": {
           "22": 1,
+          "24": 1,
+          "25": 1,
           "26": 1
         },
-        "quantity": 2,
+        "quantity": 4,
         "minimum": 3,
         "cost": 405,
         "salePrice": 745
