@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-07T21:10:09.874Z",
+  "savedAt": "2026-12-07T23:58:50.351Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -58,11 +58,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Nicadabra Ocre Truck",
-        "size": "30",
+        "size": "28, 30",
         "sizeDetails": {
+          "28": 1,
           "30": 1
         },
-        "quantity": 1,
+        "quantity": 2,
         "minimum": 4,
         "cost": 410,
         "salePrice": 750
@@ -276,13 +277,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "TRS avena",
-        "size": "27 x3, 28 x2, 29",
+        "size": "27 x2, 28 x2, 29",
         "sizeDetails": {
-          "27": 3,
+          "27": 2,
           "28": 2,
           "29": 1
         },
-        "quantity": 6,
+        "quantity": 5,
         "minimum": 3,
         "cost": 400,
         "salePrice": 740
@@ -701,13 +702,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Valentina",
-        "size": "27 x5, 28 x2, 29 x3",
+        "size": "27 x5, 28, 29 x3",
         "sizeDetails": {
           "27": 5,
-          "28": 2,
+          "28": 1,
           "29": 3
         },
-        "quantity": 10,
+        "quantity": 9,
         "minimum": 4,
         "cost": 310,
         "salePrice": 655
@@ -759,14 +760,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Sport negro",
-        "size": "23, 26, 27, 28 x2",
+        "size": "23, 26, 27, 28",
         "sizeDetails": {
           "23": 1,
           "26": 1,
           "27": 1,
-          "28": 2
+          "28": 1
         },
-        "quantity": 5,
+        "quantity": 4,
         "minimum": 1,
         "cost": 405,
         "salePrice": 745
