@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-06T18:42:36.871Z",
+  "savedAt": "2026-12-07T16:24:22.084Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -703,13 +703,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Valentina",
-        "size": "27 x5, 28 x3, 29 x3",
+        "size": "27 x5, 28 x2, 29 x3",
         "sizeDetails": {
           "27": 5,
-          "28": 3,
+          "28": 2,
           "29": 3
         },
-        "quantity": 11,
+        "quantity": 10,
         "minimum": 4,
         "cost": 310,
         "salePrice": 655
@@ -1149,12 +1149,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "botas",
         "model": "Caribu Lady Rosa Textil",
-        "size": "23, 26",
+        "size": "23",
         "sizeDetails": {
-          "23": 1,
-          "26": 1
+          "23": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 1,
         "cost": 630,
         "salePrice": 970
