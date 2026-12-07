@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-07T16:24:22.084Z",
+  "savedAt": "2026-12-07T17:10:55.507Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -409,14 +409,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "ATX café",
-        "size": "27 x3, 29 x5, 30 x2, 31",
+        "size": "27 x2, 29 x5, 30 x2, 31",
         "sizeDetails": {
-          "27": 3,
+          "27": 2,
           "29": 5,
           "30": 2,
           "31": 1
         },
-        "quantity": 11,
+        "quantity": 10,
         "minimum": 3,
         "cost": 406,
         "salePrice": 770
@@ -1428,13 +1428,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Axis 28 Rosa",
-        "size": "23, 24 x2, 25 x2",
+        "size": "23, 24, 25 x2",
         "sizeDetails": {
           "23": 1,
-          "24": 2,
+          "24": 1,
           "25": 2
         },
-        "quantity": 5,
+        "quantity": 4,
         "minimum": 1,
         "cost": 405,
         "salePrice": 750
