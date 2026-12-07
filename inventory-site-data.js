@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-07T17:10:55.507Z",
+  "savedAt": "2026-12-07T20:02:40.391Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -44,12 +44,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Nicadabra mil rayas",
-        "size": "28, 30",
+        "size": "30",
         "sizeDetails": {
-          "28": 1,
           "30": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 3,
         "cost": 400,
         "salePrice": 750
@@ -217,15 +216,15 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Bota Miel ",
-        "size": "26, 27, 28 x3, 29 x2, 30 x2",
+        "size": "26, 27, 28 x2, 29 x2, 30 x2",
         "sizeDetails": {
           "26": 1,
           "27": 1,
-          "28": 3,
+          "28": 2,
           "29": 2,
           "30": 2
         },
-        "quantity": 9,
+        "quantity": 8,
         "minimum": 0,
         "cost": 340,
         "salePrice": 680
