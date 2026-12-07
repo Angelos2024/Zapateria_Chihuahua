@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-07T20:02:40.391Z",
+  "savedAt": "2026-12-07T21:10:09.874Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -408,14 +408,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "ATX café",
-        "size": "27 x2, 29 x5, 30 x2, 31",
+        "size": "27, 29 x5, 30 x2, 31",
         "sizeDetails": {
-          "27": 2,
+          "27": 1,
           "29": 5,
           "30": 2,
           "31": 1
         },
-        "quantity": 10,
+        "quantity": 9,
         "minimum": 3,
         "cost": 406,
         "salePrice": 770
@@ -603,13 +603,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Choclo caribu negro",
-        "size": "27, 28, 30",
+        "size": "27, 30",
         "sizeDetails": {
           "27": 1,
-          "28": 1,
           "30": 1
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 2,
         "cost": 560,
         "salePrice": 900
