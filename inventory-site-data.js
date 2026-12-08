@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-08T16:36:08.869Z",
+  "savedAt": "2026-12-08T19:26:45.423Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -759,14 +759,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Sport negro",
-        "size": "23, 26, 27, 28",
+        "size": "23, 26, 27",
         "sizeDetails": {
           "23": 1,
           "26": 1,
-          "27": 1,
-          "28": 1
+          "27": 1
         },
-        "quantity": 4,
+        "quantity": 3,
         "minimum": 1,
         "cost": 405,
         "salePrice": 745
