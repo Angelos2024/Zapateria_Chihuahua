@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-07T23:58:50.351Z",
+  "savedAt": "2026-12-08T16:31:11.549Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -277,13 +277,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "TRS avena",
-        "size": "27 x2, 28 x2, 29",
+        "size": "27 x3, 28 x2, 29",
         "sizeDetails": {
-          "27": 2,
+          "27": 3,
           "28": 2,
           "29": 1
         },
-        "quantity": 5,
+        "quantity": 6,
         "minimum": 3,
         "cost": 400,
         "salePrice": 740
@@ -938,14 +938,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Mega Negro total",
-        "size": "26 x2, 27 x4, 28 x4, 29 x3",
+        "size": "26 x2, 27 x4, 28 x3, 29 x3",
         "sizeDetails": {
           "26": 2,
           "27": 4,
-          "28": 4,
+          "28": 3,
           "29": 3
         },
-        "quantity": 13,
+        "quantity": 12,
         "minimum": 0,
         "cost": 280,
         "salePrice": 630
