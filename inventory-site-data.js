@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-09T17:06:02.313Z",
+  "savedAt": "2026-12-09T19:34:18.110Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -245,12 +245,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Nicadabra Rambo",
-        "size": "26, 30 x3",
+        "size": "30 x3",
         "sizeDetails": {
-          "26": 1,
           "30": 3
         },
-        "quantity": 4,
+        "quantity": 3,
         "minimum": 3,
         "cost": 220,
         "salePrice": 540
@@ -507,16 +506,15 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Caribu Negra 340",
-        "size": "25, 26, 27, 28 x2, 29, 30",
+        "size": "25, 27, 28 x2, 29, 30",
         "sizeDetails": {
           "25": 1,
-          "26": 1,
           "27": 1,
           "28": 2,
           "29": 1,
           "30": 1
         },
-        "quantity": 7,
+        "quantity": 6,
         "minimum": 2,
         "cost": 630,
         "salePrice": 970
