@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-09T00:24:35.596Z",
+  "savedAt": "2026-12-09T17:06:02.313Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -1266,11 +1266,9 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Force Negro",
-        "size": "26",
-        "sizeDetails": {
-          "26": 1
-        },
-        "quantity": 1,
+        "size": "",
+        "sizeDetails": {},
+        "quantity": 0,
         "minimum": 3,
         "cost": 290,
         "salePrice": 630
