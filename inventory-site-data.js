@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-11T21:12:21.806Z",
+  "savedAt": "2026-12-11T21:12:40.936Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -980,16 +980,18 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "plantillas",
-        "size": "22, 26, 27 x3, 28, 29 x4, 30",
+        "size": "23 x2, 24 x2, 25 x3, 26 x2, 27 x3, 28 x3, 29 x4, 30",
         "sizeDetails": {
-          "22": 1,
-          "26": 1,
+          "23": 2,
+          "24": 2,
+          "25": 3,
+          "26": 2,
           "27": 3,
-          "28": 1,
+          "28": 3,
           "29": 4,
           "30": 1
         },
-        "quantity": 11,
+        "quantity": 20,
         "minimum": 3,
         "cost": 50,
         "salePrice": 100
