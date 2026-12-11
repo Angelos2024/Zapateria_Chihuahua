@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-10T21:46:46.396Z",
+  "savedAt": "2026-12-11T00:05:01.983Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -1010,11 +1010,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "botas",
         "model": "Shein Atx Verde",
-        "size": "26 x2",
+        "size": "26",
         "sizeDetails": {
-          "26": 2
+          "26": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 0,
         "cost": 320,
         "salePrice": 660
@@ -1151,11 +1151,9 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "botas",
         "model": "Caribu Lady Rosa Textil",
-        "size": "23",
-        "sizeDetails": {
-          "23": 1
-        },
-        "quantity": 1,
+        "size": "",
+        "sizeDetails": {},
+        "quantity": 0,
         "minimum": 1,
         "cost": 630,
         "salePrice": 970
@@ -1299,13 +1297,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Ultra negro",
-        "size": "24, 25, 26",
+        "size": "24, 25",
         "sizeDetails": {
           "24": 1,
-          "25": 1,
-          "26": 1
+          "25": 1
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 2,
         "cost": 450,
         "salePrice": 790
