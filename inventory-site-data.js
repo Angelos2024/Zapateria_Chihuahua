@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-11T00:05:01.983Z",
+  "savedAt": "2026-12-11T00:29:06.908Z",
   "source": "zapatos",
   "data": {
     "nextId": 135,
@@ -414,14 +414,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "ATX café",
-        "size": "27, 29 x5, 30 x2, 31",
+        "size": "27, 29 x5, 30, 31",
         "sizeDetails": {
           "27": 1,
           "29": 5,
-          "30": 2,
+          "30": 1,
           "31": 1
         },
-        "quantity": 9,
+        "quantity": 8,
         "minimum": 3,
         "cost": 406,
         "salePrice": 770
@@ -431,12 +431,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Cuello largo Azul",
-        "size": "28, 29",
+        "size": "28",
         "sizeDetails": {
-          "28": 1,
-          "29": 1
+          "28": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 2,
         "cost": 545,
         "salePrice": 885
