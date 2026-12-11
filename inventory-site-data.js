@@ -1,8 +1,8 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-11T00:29:06.908Z",
+  "savedAt": "2026-12-11T21:12:21.806Z",
   "source": "zapatos",
   "data": {
-    "nextId": 135,
+    "nextId": 136,
     "filters": {
       "audienceView": "ambos",
       "onlyLowStock": false
@@ -805,11 +805,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Axis 021 negro",
-        "size": "27",
+        "size": "27, 28, 29",
         "sizeDetails": {
-          "27": 1
+          "27": 1,
+          "28": 1,
+          "29": 1
         },
-        "quantity": 1,
+        "quantity": 3,
         "minimum": 2,
         "cost": 420,
         "salePrice": 760
@@ -845,12 +847,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Axis 028 naranja",
-        "size": "27, 29",
+        "size": "27, 28, 29, 30",
         "sizeDetails": {
           "27": 1,
-          "29": 1
+          "28": 1,
+          "29": 1,
+          "30": 1
         },
-        "quantity": 2,
+        "quantity": 4,
         "minimum": 2,
         "cost": 405,
         "salePrice": 750
@@ -860,11 +864,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Axis 028 azul",
-        "size": "28",
+        "size": "27, 28, 30",
         "sizeDetails": {
-          "28": 1
+          "27": 1,
+          "28": 1,
+          "30": 1
         },
-        "quantity": 1,
+        "quantity": 3,
         "minimum": 2,
         "cost": 405,
         "salePrice": 750
@@ -874,9 +880,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Axis 028 negro",
-        "size": "",
-        "sizeDetails": {},
-        "quantity": 0,
+        "size": "27, 28 x2, 29, 30",
+        "sizeDetails": {
+          "27": 1,
+          "28": 2,
+          "29": 1,
+          "30": 1
+        },
+        "quantity": 5,
         "minimum": 2,
         "cost": 405,
         "salePrice": 750
@@ -969,13 +980,16 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "plantillas",
-        "size": "27 x3, 28, 29 x4",
+        "size": "22, 26, 27 x3, 28, 29 x4, 30",
         "sizeDetails": {
+          "22": 1,
+          "26": 1,
           "27": 3,
           "28": 1,
-          "29": 4
+          "29": 4,
+          "30": 1
         },
-        "quantity": 8,
+        "quantity": 11,
         "minimum": 3,
         "cost": 50,
         "salePrice": 100
@@ -1398,11 +1412,29 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Axis 021 Rosa",
-        "size": "26",
+        "size": "23, 24 x2, 25 x2, 26",
         "sizeDetails": {
+          "23": 1,
+          "24": 2,
+          "25": 2,
           "26": 1
         },
-        "quantity": 1,
+        "quantity": 6,
+        "minimum": 2,
+        "cost": 420,
+        "salePrice": 760
+      },
+      {
+        "id": "inv-135",
+        "audienceGroup": "damas",
+        "productGroup": "tenis",
+        "model": "axis 021 lila",
+        "size": "24 x2, 25 x2",
+        "sizeDetails": {
+          "24": 2,
+          "25": 2
+        },
+        "quantity": 4,
         "minimum": 2,
         "cost": 420,
         "salePrice": 760
@@ -1412,9 +1444,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Axis 021 Negro",
-        "size": "",
-        "sizeDetails": {},
-        "quantity": 0,
+        "size": "23, 24, 25, 26",
+        "sizeDetails": {
+          "23": 1,
+          "24": 1,
+          "25": 1,
+          "26": 1
+        },
+        "quantity": 4,
         "minimum": 2,
         "cost": 420,
         "salePrice": 760
