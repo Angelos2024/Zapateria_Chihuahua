@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-13T19:54:05.476Z",
+  "savedAt": "2026-12-13T21:18:16.844Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -647,11 +647,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Vsport",
-        "size": "26 x3",
+        "size": "26 x2",
         "sizeDetails": {
-          "26": 3
+          "26": 2
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 0,
         "cost": 260,
         "salePrice": 570
@@ -878,14 +878,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Axis 028 negro",
-        "size": "27, 28 x2, 29, 30",
+        "size": "27, 28 x2, 30",
         "sizeDetails": {
           "27": 1,
           "28": 2,
-          "29": 1,
           "30": 1
         },
-        "quantity": 5,
+        "quantity": 4,
         "minimum": 2,
         "cost": 405,
         "salePrice": 750
