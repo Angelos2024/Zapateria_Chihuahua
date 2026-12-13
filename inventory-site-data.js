@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-11T21:12:40.936Z",
+  "savedAt": "2026-12-13T18:36:18.768Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -185,11 +185,9 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Botin BullDog café",
-        "size": "29",
-        "sizeDetails": {
-          "29": 1
-        },
-        "quantity": 1,
+        "size": "",
+        "sizeDetails": {},
+        "quantity": 0,
         "minimum": 0,
         "cost": 410,
         "salePrice": 750
@@ -345,14 +343,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "TRS soldador Dakota",
-        "size": "27 x2, 28 x3, 29 x2, 30 x2",
+        "size": "27, 28 x3, 29 x2, 30 x2",
         "sizeDetails": {
-          "27": 2,
+          "27": 1,
           "28": 3,
           "29": 2,
           "30": 2
         },
-        "quantity": 9,
+        "quantity": 8,
         "minimum": 2,
         "cost": 400,
         "salePrice": 740
@@ -951,14 +949,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Mega Negro total",
-        "size": "26 x2, 27 x4, 28 x3, 29 x3",
+        "size": "26 x2, 27 x4, 28 x2, 29 x3",
         "sizeDetails": {
           "26": 2,
           "27": 4,
-          "28": 3,
+          "28": 2,
           "29": 3
         },
-        "quantity": 12,
+        "quantity": 11,
         "minimum": 0,
         "cost": 280,
         "salePrice": 630
