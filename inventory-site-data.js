@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-13T19:00:50.898Z",
+  "savedAt": "2026-12-13T19:54:05.476Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -272,13 +272,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "TRS avena",
-        "size": "27 x3, 28 x2, 29",
+        "size": "27 x2, 28 x2, 29",
         "sizeDetails": {
-          "27": 3,
+          "27": 2,
           "28": 2,
           "29": 1
         },
-        "quantity": 6,
+        "quantity": 5,
         "minimum": 3,
         "cost": 400,
         "salePrice": 740
