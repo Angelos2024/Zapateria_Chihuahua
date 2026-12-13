@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-13T18:39:33.865Z",
+  "savedAt": "2026-12-13T19:00:50.898Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -142,12 +142,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Chupacabras negra",
-        "size": "26, 27 x2",
+        "size": "26, 27",
         "sizeDetails": {
           "26": 1,
-          "27": 2
+          "27": 1
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 3,
         "cost": 370,
         "salePrice": 710
