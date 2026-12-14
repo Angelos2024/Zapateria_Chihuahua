@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-14T17:05:18.048Z",
+  "savedAt": "2026-12-14T18:04:42.253Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -788,11 +788,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Shein Negro",
-        "size": "29 x3",
+        "size": "29 x2",
         "sizeDetails": {
-          "29": 3
+          "29": 2
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 4,
         "cost": 310,
         "salePrice": 680
