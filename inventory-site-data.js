@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-13T21:50:35.760Z",
+  "savedAt": "2026-12-14T17:05:18.048Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -1475,13 +1475,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Vsport gris",
-        "size": "23 x2, 24, 25 x2",
+        "size": "23 x2, 24",
         "sizeDetails": {
           "23": 2,
-          "24": 1,
-          "25": 2
+          "24": 1
         },
-        "quantity": 5,
+        "quantity": 3,
         "minimum": 0,
         "cost": 260,
         "salePrice": 570
