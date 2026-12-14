@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-14T18:04:42.253Z",
+  "savedAt": "2026-12-14T18:13:48.550Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -919,13 +919,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Puma",
-        "size": "27, 28 x2, 29 x2",
+        "size": "28 x2, 29 x2",
         "sizeDetails": {
-          "27": 1,
           "28": 2,
           "29": 2
         },
-        "quantity": 5,
+        "quantity": 4,
         "minimum": 0,
         "cost": 340,
         "salePrice": 680
