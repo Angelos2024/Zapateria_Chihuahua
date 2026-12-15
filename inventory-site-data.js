@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-14T18:41:46.529Z",
+  "savedAt": "2026-12-15T23:02:56.019Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -702,13 +702,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Valentina",
-        "size": "27 x5, 28, 29 x3",
+        "size": "27 x5, 29 x3",
         "sizeDetails": {
           "27": 5,
-          "28": 1,
           "29": 3
         },
-        "quantity": 9,
+        "quantity": 8,
         "minimum": 4,
         "cost": 310,
         "salePrice": 655
@@ -802,13 +801,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Axis 021 negro",
-        "size": "27, 28, 29",
+        "size": "28, 29",
         "sizeDetails": {
-          "27": 1,
           "28": 1,
           "29": 1
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 2,
         "cost": 420,
         "salePrice": 760
@@ -975,18 +973,18 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "plantillas",
-        "size": "23 x2, 24 x2, 25 x3, 26 x2, 27 x3, 28 x3, 29 x4, 30",
+        "size": "23 x2, 24 x2, 25 x3, 26, 27 x3, 28 x3, 29 x4, 30",
         "sizeDetails": {
           "23": 2,
           "24": 2,
           "25": 3,
-          "26": 2,
+          "26": 1,
           "27": 3,
           "28": 3,
           "29": 4,
           "30": 1
         },
-        "quantity": 20,
+        "quantity": 19,
         "minimum": 3,
         "cost": 50,
         "salePrice": 100
