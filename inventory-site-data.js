@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-16T22:25:10.658Z",
+  "savedAt": "2026-12-16T23:13:12.949Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -699,12 +699,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Valentina",
-        "size": "27 x5, 29 x3",
+        "size": "27 x4, 29 x3",
         "sizeDetails": {
-          "27": 5,
+          "27": 4,
           "29": 3
         },
-        "quantity": 8,
+        "quantity": 7,
         "minimum": 4,
         "cost": 310,
         "salePrice": 655
