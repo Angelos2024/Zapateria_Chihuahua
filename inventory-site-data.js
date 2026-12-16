@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-16T16:38:10.823Z",
+  "savedAt": "2026-12-16T17:50:32.516Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -142,12 +142,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Chupacabras negra",
-        "size": "26, 27",
+        "size": "26",
         "sizeDetails": {
-          "26": 1,
-          "27": 1
+          "26": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 3,
         "cost": 370,
         "salePrice": 710
@@ -197,13 +196,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Botin BullDog negra",
-        "size": "26, 27 x2, 29",
+        "size": "26, 27 x2",
         "sizeDetails": {
           "26": 1,
-          "27": 2,
-          "29": 1
+          "27": 2
         },
-        "quantity": 4,
+        "quantity": 3,
         "minimum": 0,
         "cost": 410,
         "salePrice": 750
@@ -973,18 +971,18 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "plantillas",
-        "size": "23 x2, 24 x2, 25 x3, 26, 27 x3, 28 x3, 29 x4, 30",
+        "size": "23 x2, 24 x2, 25 x3, 26, 27 x3, 28 x2, 29 x4, 30",
         "sizeDetails": {
           "23": 2,
           "24": 2,
           "25": 3,
           "26": 1,
           "27": 3,
-          "28": 3,
+          "28": 2,
           "29": 4,
           "30": 1
         },
-        "quantity": 19,
+        "quantity": 18,
         "minimum": 3,
         "cost": 50,
         "salePrice": 100
