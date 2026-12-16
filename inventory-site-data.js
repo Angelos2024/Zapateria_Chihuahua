@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-16T18:02:48.900Z",
+  "savedAt": "2026-12-16T22:25:10.658Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -112,13 +112,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Chupacabras Ocre ",
-        "size": "26, 27, 30",
+        "size": "26, 30",
         "sizeDetails": {
           "26": 1,
-          "27": 1,
           "30": 1
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 3,
         "cost": 370,
         "salePrice": 710
@@ -340,14 +339,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "TRS soldador Dakota",
-        "size": "27, 28 x3, 29 x2, 30 x2",
+        "size": "27, 28 x3, 29, 30",
         "sizeDetails": {
           "27": 1,
           "28": 3,
-          "29": 2,
-          "30": 2
+          "29": 1,
+          "30": 1
         },
-        "quantity": 8,
+        "quantity": 6,
         "minimum": 2,
         "cost": 400,
         "salePrice": 740
