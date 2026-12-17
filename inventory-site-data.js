@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-16T23:13:12.949Z",
+  "savedAt": "2026-12-17T00:38:53.917Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -408,14 +408,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "ATX café",
-        "size": "27, 29 x5, 30, 31",
+        "size": "27, 29 x4, 31",
         "sizeDetails": {
           "27": 1,
-          "29": 5,
-          "30": 1,
+          "29": 4,
           "31": 1
         },
-        "quantity": 8,
+        "quantity": 6,
         "minimum": 3,
         "cost": 406,
         "salePrice": 770
