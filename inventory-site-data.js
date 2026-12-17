@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-17T00:38:53.917Z",
+  "savedAt": "2026-12-17T23:45:39.298Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -13,12 +13,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Nicadabra Ocre suela de Goma",
-        "size": "26, 29",
+        "size": "26",
         "sizeDetails": {
-          "26": 1,
-          "29": 1
+          "26": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 4,
         "cost": 400,
         "salePrice": 740
@@ -269,13 +268,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "TRS avena",
-        "size": "27 x2, 28 x2, 29",
+        "size": "27, 29",
         "sizeDetails": {
-          "27": 2,
-          "28": 2,
+          "27": 1,
           "29": 1
         },
-        "quantity": 5,
+        "quantity": 2,
         "minimum": 3,
         "cost": 400,
         "salePrice": 740
