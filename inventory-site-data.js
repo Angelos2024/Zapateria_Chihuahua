@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-17T23:46:06.032Z",
+  "savedAt": "2026-12-18T23:43:01.746Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -1591,13 +1591,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Valentina",
-        "size": "23, 24, 26",
+        "size": "24, 26",
         "sizeDetails": {
-          "23": 1,
           "24": 1,
           "26": 1
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 6,
         "cost": 310,
         "salePrice": 655
