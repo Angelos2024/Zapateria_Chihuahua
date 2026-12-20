@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-18T23:43:01.746Z",
+  "savedAt": "2026-12-20T20:48:09.111Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -209,15 +209,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Bota Miel ",
-        "size": "26, 27, 28 x2, 29 x2, 30 x2",
+        "size": "27, 28 x2, 29 x2, 30 x2",
         "sizeDetails": {
-          "26": 1,
           "27": 1,
           "28": 2,
           "29": 2,
           "30": 2
         },
-        "quantity": 8,
+        "quantity": 7,
         "minimum": 0,
         "cost": 340,
         "salePrice": 680
@@ -853,13 +852,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Axis 028 azul",
-        "size": "27, 28, 30",
+        "size": "28, 30",
         "sizeDetails": {
-          "27": 1,
           "28": 1,
           "30": 1
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 2,
         "cost": 405,
         "salePrice": 750
