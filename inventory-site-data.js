@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-20T20:48:09.111Z",
+  "savedAt": "2026-12-20T23:04:02.851Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -503,15 +503,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Caribu Negra 340",
-        "size": "25, 27, 28 x2, 29, 30",
+        "size": "25, 27, 28 x2, 30",
         "sizeDetails": {
           "25": 1,
           "27": 1,
           "28": 2,
-          "29": 1,
           "30": 1
         },
-        "quantity": 6,
+        "quantity": 5,
         "minimum": 2,
         "cost": 630,
         "salePrice": 970
@@ -965,7 +964,7 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "plantillas",
-        "size": "23 x2, 24 x2, 25 x3, 26, 27 x3, 28 x2, 29 x4, 30",
+        "size": "23 x2, 24 x2, 25 x3, 26, 27 x3, 28 x2, 29 x3, 30",
         "sizeDetails": {
           "23": 2,
           "24": 2,
@@ -973,10 +972,10 @@ window.INVENTORY_SITE_DATA = {
           "26": 1,
           "27": 3,
           "28": 2,
-          "29": 4,
+          "29": 3,
           "30": 1
         },
-        "quantity": 18,
+        "quantity": 17,
         "minimum": 3,
         "cost": 50,
         "salePrice": 100
