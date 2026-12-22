@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-22T01:21:36.536Z",
+  "savedAt": "2026-12-22T17:14:00.035Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -1430,14 +1430,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Axis 021 Negro",
-        "size": "23, 24, 25, 26",
+        "size": "23, 24, 25",
         "sizeDetails": {
           "23": 1,
           "24": 1,
-          "25": 1,
-          "26": 1
+          "25": 1
         },
-        "quantity": 4,
+        "quantity": 3,
         "minimum": 2,
         "cost": 420,
         "salePrice": 760
