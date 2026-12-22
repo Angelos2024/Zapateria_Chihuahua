@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-21T18:07:15.268Z",
+  "savedAt": "2026-12-22T01:21:36.536Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -194,12 +194,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Botin BullDog negra",
-        "size": "26, 27 x2",
+        "size": "26, 27",
         "sizeDetails": {
           "26": 1,
-          "27": 2
+          "27": 1
         },
-        "quantity": 3,
+        "quantity": 2,
         "minimum": 0,
         "cost": 410,
         "salePrice": 750
