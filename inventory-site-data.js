@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-22T17:14:00.035Z",
+  "savedAt": "2026-12-22T23:57:02.516Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -336,14 +336,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "TRS soldador Dakota",
-        "size": "27, 28 x3, 29, 30",
+        "size": "28 x3, 29, 30",
         "sizeDetails": {
-          "27": 1,
           "28": 3,
           "29": 1,
           "30": 1
         },
-        "quantity": 6,
+        "quantity": 5,
         "minimum": 2,
         "cost": 400,
         "salePrice": 740
@@ -489,11 +488,9 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Shein Atx Negro",
-        "size": "27",
-        "sizeDetails": {
-          "27": 1
-        },
-        "quantity": 1,
+        "size": "",
+        "sizeDetails": {},
+        "quantity": 0,
         "minimum": 3,
         "cost": 320,
         "salePrice": 660
