@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-23T19:00:33.505Z",
+  "savedAt": "2026-12-23T19:04:09.050Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -625,13 +625,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Force negro",
-        "size": "27 x4, 28 x5, 29 x2",
+        "size": "27 x5, 28 x5, 29 x2",
         "sizeDetails": {
-          "27": 4,
+          "27": 5,
           "28": 5,
           "29": 2
         },
-        "quantity": 11,
+        "quantity": 12,
         "minimum": 5,
         "cost": 290,
         "salePrice": 630
@@ -1262,9 +1262,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Force Blanco",
-        "size": "",
-        "sizeDetails": {},
-        "quantity": 0,
+        "size": "23 x2, 24 x4, 25 x5, 26 x4",
+        "sizeDetails": {
+          "23": 2,
+          "24": 4,
+          "25": 5,
+          "26": 4
+        },
+        "quantity": 15,
         "minimum": 3,
         "cost": 260,
         "salePrice": 600
@@ -1274,9 +1279,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Force Negro",
-        "size": "",
-        "sizeDetails": {},
-        "quantity": 0,
+        "size": "23 x2, 24 x5, 25 x5, 26 x2",
+        "sizeDetails": {
+          "23": 2,
+          "24": 5,
+          "25": 5,
+          "26": 2
+        },
+        "quantity": 14,
         "minimum": 3,
         "cost": 290,
         "salePrice": 630
@@ -1551,11 +1561,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Puma",
-        "size": "26",
+        "size": "25 x2, 26",
         "sizeDetails": {
+          "25": 2,
           "26": 1
         },
-        "quantity": 1,
+        "quantity": 3,
         "minimum": 3,
         "cost": 340,
         "salePrice": 680
@@ -1592,12 +1603,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Valentina",
-        "size": "24, 26",
+        "size": "24 x4, 25 x3, 26 x3",
         "sizeDetails": {
-          "24": 1,
-          "26": 1
+          "24": 4,
+          "25": 3,
+          "26": 3
         },
-        "quantity": 2,
+        "quantity": 10,
         "minimum": 6,
         "cost": 310,
         "salePrice": 655
