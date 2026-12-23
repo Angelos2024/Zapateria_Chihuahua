@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-22T23:57:02.516Z",
+  "savedAt": "2026-12-23T16:16:17.095Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -13,11 +13,9 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Nicadabra Ocre suela de Goma",
-        "size": "26",
-        "sizeDetails": {
-          "26": 1
-        },
-        "quantity": 1,
+        "size": "",
+        "sizeDetails": {},
+        "quantity": 0,
         "minimum": 4,
         "cost": 400,
         "salePrice": 740
@@ -194,12 +192,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Botin BullDog negra",
-        "size": "26, 27",
+        "size": "27",
         "sizeDetails": {
-          "26": 1,
           "27": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 0,
         "cost": 410,
         "salePrice": 750
