@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-23T16:16:17.095Z",
+  "savedAt": "2026-12-23T18:47:45.424Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -695,8 +695,8 @@ window.INVENTORY_SITE_DATA = {
         },
         "quantity": 7,
         "minimum": 4,
-        "cost": 310,
-        "salePrice": 655
+        "cost": 313,
+        "salePrice": 650
       },
       {
         "id": "inv-46",
