@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-23T19:04:09.050Z",
+  "savedAt": "2026-12-23T23:17:41.606Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -333,13 +333,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "TRS soldador Dakota",
-        "size": "28 x3, 29, 30",
+        "size": "28 x2, 29, 30",
         "sizeDetails": {
-          "28": 3,
+          "28": 2,
           "29": 1,
           "30": 1
         },
-        "quantity": 5,
+        "quantity": 4,
         "minimum": 2,
         "cost": 400,
         "salePrice": 740
@@ -855,12 +855,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Axis 028 azul",
-        "size": "28, 30",
+        "size": "30",
         "sizeDetails": {
-          "28": 1,
           "30": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 2,
         "cost": 405,
         "salePrice": 750
@@ -912,13 +911,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Puma",
-        "size": "27 x4, 28 x5, 29 x4",
+        "size": "27 x4, 28 x4, 29 x4",
         "sizeDetails": {
           "27": 4,
-          "28": 5,
+          "28": 4,
           "29": 4
         },
-        "quantity": 13,
+        "quantity": 12,
         "minimum": 0,
         "cost": 340,
         "salePrice": 680
