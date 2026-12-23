@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-23T18:47:45.424Z",
+  "savedAt": "2026-12-23T19:00:33.505Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -401,13 +401,15 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "ATX café",
-        "size": "27, 29 x4, 31",
+        "size": "27 x3, 28 x4, 29 x4, 30 x2, 31",
         "sizeDetails": {
-          "27": 1,
+          "27": 3,
+          "28": 4,
           "29": 4,
+          "30": 2,
           "31": 1
         },
-        "quantity": 6,
+        "quantity": 14,
         "minimum": 3,
         "cost": 406,
         "salePrice": 770
@@ -576,11 +578,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Bota Leo",
-        "size": "29 x2",
+        "size": "27 x4, 28 x4, 29 x2",
         "sizeDetails": {
+          "27": 4,
+          "28": 4,
           "29": 2
         },
-        "quantity": 2,
+        "quantity": 10,
         "minimum": 0,
         "cost": 397,
         "salePrice": 740
@@ -605,12 +609,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Force blanco",
-        "size": "27, 29 x2",
+        "size": "27 x4, 28 x3, 29 x2",
         "sizeDetails": {
-          "27": 1,
+          "27": 4,
+          "28": 3,
           "29": 2
         },
-        "quantity": 3,
+        "quantity": 9,
         "minimum": 5,
         "cost": 260,
         "salePrice": 600
@@ -620,9 +625,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Force negro",
-        "size": "",
-        "sizeDetails": {},
-        "quantity": 0,
+        "size": "27 x4, 28 x5, 29 x2",
+        "sizeDetails": {
+          "27": 4,
+          "28": 5,
+          "29": 2
+        },
+        "quantity": 11,
         "minimum": 5,
         "cost": 290,
         "salePrice": 630
@@ -688,12 +697,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Valentina",
-        "size": "27 x4, 29 x3",
+        "size": "27 x8, 28 x4, 29 x3",
         "sizeDetails": {
-          "27": 4,
+          "27": 8,
+          "28": 4,
           "29": 3
         },
-        "quantity": 7,
+        "quantity": 15,
         "minimum": 4,
         "cost": 313,
         "salePrice": 650
@@ -902,12 +912,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Puma",
-        "size": "28, 29 x2",
+        "size": "27 x4, 28 x5, 29 x4",
         "sizeDetails": {
-          "28": 1,
-          "29": 2
+          "27": 4,
+          "28": 5,
+          "29": 4
         },
-        "quantity": 3,
+        "quantity": 13,
         "minimum": 0,
         "cost": 340,
         "salePrice": 680
