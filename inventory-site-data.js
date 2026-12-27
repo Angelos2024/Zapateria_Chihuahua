@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-27T19:03:15.556Z",
+  "savedAt": "2026-12-27T20:48:39.373Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -109,12 +109,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Chupacabras Ocre ",
-        "size": "26, 30",
+        "size": "30",
         "sizeDetails": {
-          "26": 1,
           "30": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 3,
         "cost": 370,
         "salePrice": 710
@@ -138,11 +137,9 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Chupacabras negra",
-        "size": "26",
-        "sizeDetails": {
-          "26": 1
-        },
-        "quantity": 1,
+        "size": "",
+        "sizeDetails": {},
+        "quantity": 0,
         "minimum": 3,
         "cost": 370,
         "salePrice": 710
@@ -576,13 +573,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Bota Leo",
-        "size": "27 x4, 28 x4, 29 x2",
+        "size": "26, 27 x4, 28 x4, 29 x2",
         "sizeDetails": {
+          "26": 1,
           "27": 4,
           "28": 4,
           "29": 2
         },
-        "quantity": 10,
+        "quantity": 11,
         "minimum": 0,
         "cost": 397,
         "salePrice": 740
@@ -1010,11 +1008,9 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "botas",
         "model": "Shein Atx Verde",
-        "size": "26",
-        "sizeDetails": {
-          "26": 1
-        },
-        "quantity": 1,
+        "size": "",
+        "sizeDetails": {},
+        "quantity": 0,
         "minimum": 0,
         "cost": 320,
         "salePrice": 660
