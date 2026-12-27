@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-27T17:21:02.977Z",
+  "savedAt": "2026-12-27T19:03:15.556Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -592,12 +592,11 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Choclo caribu negro",
-        "size": "27, 30",
+        "size": "30",
         "sizeDetails": {
-          "27": 1,
           "30": 1
         },
-        "quantity": 2,
+        "quantity": 1,
         "minimum": 2,
         "cost": 560,
         "salePrice": 900
