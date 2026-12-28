@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-28T21:42:12.354Z",
+  "savedAt": "2026-12-28T22:45:31.646Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -186,8 +186,8 @@ window.INVENTORY_SITE_DATA = {
         },
         "quantity": 11,
         "minimum": 0,
-        "cost": 410,
-        "salePrice": 750
+        "cost": 420,
+        "salePrice": 760
       },
       {
         "id": "inv-133",
@@ -200,8 +200,8 @@ window.INVENTORY_SITE_DATA = {
         },
         "quantity": 1,
         "minimum": 0,
-        "cost": 410,
-        "salePrice": 750
+        "cost": 420,
+        "salePrice": 760
       },
       {
         "id": "inv-134",
