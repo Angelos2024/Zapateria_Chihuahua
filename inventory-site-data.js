@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-28T16:56:16.401Z",
+  "savedAt": "2026-12-28T20:02:53.886Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -691,13 +691,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Valentina",
-        "size": "27 x8, 28 x4, 29 x3",
+        "size": "27 x7, 28 x4, 29 x3",
         "sizeDetails": {
-          "27": 8,
+          "27": 7,
           "28": 4,
           "29": 3
         },
-        "quantity": 15,
+        "quantity": 14,
         "minimum": 4,
         "cost": 313,
         "salePrice": 650
@@ -1594,13 +1594,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "tenis",
         "model": "Valentina",
-        "size": "24 x4, 25 x3, 26 x3",
+        "size": "24 x3, 25 x3, 26 x3",
         "sizeDetails": {
-          "24": 4,
+          "24": 3,
           "25": 3,
           "26": 3
         },
-        "quantity": 10,
+        "quantity": 9,
         "minimum": 6,
         "cost": 310,
         "salePrice": 655
