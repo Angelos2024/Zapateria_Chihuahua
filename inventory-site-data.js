@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-28T20:02:53.886Z",
+  "savedAt": "2026-12-28T20:17:42.966Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -1090,11 +1090,9 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "damas",
         "productGroup": "botas",
         "model": "Soldador Riber's",
-        "size": "23",
-        "sizeDetails": {
-          "23": 1
-        },
-        "quantity": 1,
+        "size": "",
+        "sizeDetails": {},
+        "quantity": 0,
         "minimum": 0,
         "cost": 455,
         "salePrice": 795
