@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-28T20:17:42.966Z",
+  "savedAt": "2026-12-28T21:23:33.675Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -81,13 +81,15 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Nicadabra Everest",
-        "size": "29 x2, 30, 31",
+        "size": "27 x3, 28 x3, 29 x2, 30, 31",
         "sizeDetails": {
+          "27": 3,
+          "28": 3,
           "29": 2,
           "30": 1,
           "31": 1
         },
-        "quantity": 4,
+        "quantity": 10,
         "minimum": 3,
         "cost": 400,
         "salePrice": 740
@@ -175,9 +177,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Botin BullDog café",
-        "size": "",
-        "sizeDetails": {},
-        "quantity": 0,
+        "size": "26 x2, 27 x4, 28 x4, 29",
+        "sizeDetails": {
+          "26": 2,
+          "27": 4,
+          "28": 4,
+          "29": 1
+        },
+        "quantity": 11,
         "minimum": 0,
         "cost": 410,
         "salePrice": 750
