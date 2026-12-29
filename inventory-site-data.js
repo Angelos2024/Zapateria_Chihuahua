@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-29T15:35:33.101Z",
+  "savedAt": "2026-12-29T17:27:54.930Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -938,14 +938,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Mega Negro total",
-        "size": "26 x2, 27 x4, 28 x2, 29 x3",
+        "size": "26 x2, 27 x4, 28, 29 x3",
         "sizeDetails": {
           "26": 2,
           "27": 4,
-          "28": 2,
+          "28": 1,
           "29": 3
         },
-        "quantity": 11,
+        "quantity": 10,
         "minimum": 0,
         "cost": 280,
         "salePrice": 630
