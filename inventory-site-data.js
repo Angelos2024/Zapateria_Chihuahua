@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-29T17:27:54.930Z",
+  "savedAt": "2026-12-29T19:12:56.297Z",
   "source": "zapatos",
   "data": {
     "nextId": 136,
@@ -177,14 +177,14 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "calzado-vaquero",
         "model": "Botin BullDog café",
-        "size": "26 x2, 27 x4, 28 x4, 29",
+        "size": "26 x2, 27 x3, 28 x4, 29",
         "sizeDetails": {
           "26": 2,
-          "27": 4,
+          "27": 3,
           "28": 4,
           "29": 1
         },
-        "quantity": 11,
+        "quantity": 10,
         "minimum": 0,
         "cost": 420,
         "salePrice": 760
@@ -910,13 +910,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "tenis",
         "model": "Puma",
-        "size": "27 x4, 28 x4, 29 x4",
+        "size": "27 x4, 28 x3, 29 x4",
         "sizeDetails": {
           "27": 4,
-          "28": 4,
+          "28": 3,
           "29": 4
         },
-        "quantity": 12,
+        "quantity": 11,
         "minimum": 0,
         "cost": 340,
         "salePrice": 680
