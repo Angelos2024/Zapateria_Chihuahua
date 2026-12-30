@@ -1,5 +1,5 @@
 window.PRODUCT_ADMIN_DATA = {
-  "savedAt": "2026-12-30T00:05:45.666Z",
+  "savedAt": "2026-12-30T17:11:27.434Z",
   "source": "product-admin",
   "products": {
     "inventory:botas:atx cafe": {
@@ -1247,7 +1247,8 @@ window.PRODUCT_ADMIN_DATA = {
     },
     "inventory:botas:shein atx puma negro": {
       "images": [
-        "img/productos/admin-inventory-botas-shein-atx-puma-negro-20261229-180251-1.jpg"
+        "img/productos/admin-inventory-botas-shein-atx-puma-negro-20261229-180251-1.jpg",
+        "img/productos/admin-inventory-botas-shein-atx-puma-negro-20261230-111105-2.jpg"
       ],
       "coverImage": "img/productos/admin-inventory-botas-shein-atx-puma-negro-20261229-180251-1.jpg",
       "image": "img/productos/admin-inventory-botas-shein-atx-puma-negro-20261229-180251-1.jpg"
@@ -1255,7 +1256,8 @@ window.PRODUCT_ADMIN_DATA = {
     "inventory:botas:shein atx puma verde": {
       "minSize": 25,
       "images": [
-        "img/productos/admin-inventory-botas-shein-atx-puma-verde-20261229-180259-1.jpg"
+        "img/productos/admin-inventory-botas-shein-atx-puma-verde-20261229-180259-1.jpg",
+        "img/productos/admin-inventory-botas-shein-atx-puma-verde-20261230-111110-2.jpg"
       ],
       "coverImage": "img/productos/admin-inventory-botas-shein-atx-puma-verde-20261229-180259-1.jpg",
       "image": "img/productos/admin-inventory-botas-shein-atx-puma-verde-20261229-180259-1.jpg"
@@ -1263,7 +1265,8 @@ window.PRODUCT_ADMIN_DATA = {
     "inventory:tenis:shein puma negro": {
       "minSize": 25,
       "images": [
-        "img/productos/admin-inventory-tenis-shein-puma-negro-20261229-180450-1.jpg"
+        "img/productos/admin-inventory-tenis-shein-puma-negro-20261229-180450-1.jpg",
+        "img/productos/admin-inventory-tenis-shein-puma-negro-20261230-111127-2.jpg"
       ],
       "coverImage": "img/productos/admin-inventory-tenis-shein-puma-negro-20261229-180450-1.jpg",
       "image": "img/productos/admin-inventory-tenis-shein-puma-negro-20261229-180450-1.jpg"
