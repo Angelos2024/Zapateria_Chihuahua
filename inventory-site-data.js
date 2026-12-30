@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-30T17:39:31.735Z",
+  "savedAt": "2026-12-30T22:27:16.094Z",
   "source": "zapatos",
   "data": {
     "nextId": 140,
@@ -498,12 +498,12 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Shein Atx puma verde",
-        "size": "27 x5, 28 x6",
+        "size": "27 x5, 28 x5",
         "sizeDetails": {
           "27": 5,
-          "28": 6
+          "28": 5
         },
-        "quantity": 11,
+        "quantity": 10,
         "minimum": 0,
         "cost": 369,
         "salePrice": 710
@@ -513,13 +513,13 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Shein Atx puma negro",
-        "size": "27 x5, 28 x7, 29 x2",
+        "size": "27 x5, 28 x6, 29 x2",
         "sizeDetails": {
           "27": 5,
-          "28": 7,
+          "28": 6,
           "29": 2
         },
-        "quantity": 14,
+        "quantity": 13,
         "minimum": 0,
         "cost": 369,
         "salePrice": 710
