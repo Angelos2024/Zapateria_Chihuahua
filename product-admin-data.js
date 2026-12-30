@@ -1,5 +1,5 @@
 window.PRODUCT_ADMIN_DATA = {
-  "savedAt": "2026-12-30T17:11:27.434Z",
+  "savedAt": "2026-12-30T17:39:08.220Z",
   "source": "product-admin",
   "products": {
     "inventory:botas:atx cafe": {
@@ -1257,7 +1257,7 @@ window.PRODUCT_ADMIN_DATA = {
       "minSize": 25,
       "images": [
         "img/productos/admin-inventory-botas-shein-atx-puma-verde-20261229-180259-1.jpg",
-        "img/productos/admin-inventory-botas-shein-atx-puma-verde-20261230-111110-2.jpg"
+        "img/productos/admin-inventory-botas-shein-atx-puma-verde-20261230-113908-2.jpg"
       ],
       "coverImage": "img/productos/admin-inventory-botas-shein-atx-puma-verde-20261229-180259-1.jpg",
       "image": "img/productos/admin-inventory-botas-shein-atx-puma-verde-20261229-180259-1.jpg"

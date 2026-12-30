@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-30T17:12:11.301Z",
+  "savedAt": "2026-12-30T17:39:31.735Z",
   "source": "zapatos",
   "data": {
     "nextId": 140,
