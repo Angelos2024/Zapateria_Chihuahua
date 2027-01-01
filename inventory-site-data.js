@@ -1,5 +1,5 @@
 window.INVENTORY_SITE_DATA = {
-  "savedAt": "2026-12-30T22:27:16.094Z",
+  "savedAt": "2027-01-01T17:05:56.652Z",
   "source": "zapatos",
   "data": {
     "nextId": 140,
@@ -513,13 +513,15 @@ window.INVENTORY_SITE_DATA = {
         "audienceGroup": "caballero",
         "productGroup": "botas",
         "model": "Shein Atx puma negro",
-        "size": "27 x5, 28 x6, 29 x2",
+        "size": "25 x3, 26, 27 x5, 28 x6, 29 x2",
         "sizeDetails": {
+          "25": 3,
+          "26": 1,
           "27": 5,
           "28": 6,
           "29": 2
         },
-        "quantity": 13,
+        "quantity": 17,
         "minimum": 0,
         "cost": 369,
         "salePrice": 710
